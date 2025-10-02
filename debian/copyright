@@ -13,7 +13,6 @@ Comment: Remove file that are found in the debian tree or need to be rebuilt
 Files-Excluded: docs/favicon.ico
  docs/css/normalize*.css
  docs/js/*
- assets/*.png
 Files-Excluded-workerpool: src/generated/embeddedWorker.js
 
 Files: *

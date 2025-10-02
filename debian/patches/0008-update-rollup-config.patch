@@ -1,0 +1,38 @@
+Description: update rollup config
+Author: Yadd <yadd@debian.org>
+Forwarded: not-needed
+Last-Update: 2024-04-07
+
+--- a/workerpool/rollup.config.mjs
++++ b/workerpool/rollup.config.mjs
+@@ -3,7 +3,7 @@
+ import babel from "@rollup/plugin-babel";
+ import commonjs from "@rollup/plugin-commonjs";
+ import format from 'date-format'
+-import terser from '@rollup/plugin-terser';
++import { terser } from 'rollup-plugin-terser';
+ import { defineConfig } from 'rollup'
+ const packages = fse.readJSONSync("./package.json");
+ function createBanner() {
+@@ -69,9 +69,7 @@
+         },
+         plugins: [
+             ...commonPlugin,
+-            terser({
+-                maxWorkers: 4
+-            }),
++            terser(),
+             {
+                 name: "outputEmbeddedWorker",
+                 generateBundle(_, output) {
+@@ -101,9 +99,7 @@
+         },
+         plugins: [
+             ...commonPlugin,
+-            terser({
+-                maxWorkers: 4
+-            })
++            terser(),
+         ],
+     },
+ ]);

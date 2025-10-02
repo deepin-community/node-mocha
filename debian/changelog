@@ -1,8 +1,41 @@
-node-mocha (10.2.0+ds1+~cs29.5.1-1deepin1) unstable; urgency=medium
+node-mocha (10.7.2+ds1+~cs33.1.11-2) unstable; urgency=medium
 
-  * override dh_auto_configure, create missing workerpool/src/generated.
+  * Team upload
+  * Bact to unstable
 
- -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 19 Oct 2023 11:27:29 +0800
+ -- Yadd <yadd@debian.org>  Sun, 18 Aug 2024 17:40:27 +0400
+
+node-mocha (10.7.2+ds1+~cs33.1.11-1) experimental; urgency=medium
+
+  * Team upload
+  * New upstream version 10.7.2+ds1+~cs33.1.11
+  * Unfuzz patches
+
+ -- Yadd <yadd@debian.org>  Fri, 09 Aug 2024 14:42:53 +0400
+
+node-mocha (10.5.2+ds1+~cs33.1.11-1) experimental; urgency=medium
+
+  * Declare compliance with policy 4.7.0
+  * Import mocha icons
+  * New upstream version 10.5.2+ds1+~cs33.1.11
+  * Unfuzz patches
+
+ -- Yadd <yadd@debian.org>  Tue, 02 Jul 2024 16:13:52 +0400
+
+node-mocha (10.4.0+ds1+~cs33.1.8-1) unstable; urgency=medium
+
+  * New upstream version 10.4.0+ds1+~cs33.1.8, updates:
+    + flat from 6.0.0 tp 6.0.1
+    + log-symbols from 5.1.0 to 6.0.0
+    + mocha from 10.2.0 to 10.4.0
+    + @types/mocha from 10.0.1 to 10.0.6
+    + workerpool from 6.4.0 to 9.1.1
+  * Update patches
+  * Update build
+  * Add build dependencies: node-fs-extra, node-rollup-plugin-babel,
+    node-rollup-plugin-commonjs, node-rollup-plugin-terser, node-typescript
+
+ -- Yadd <yadd@debian.org>  Sun, 07 Apr 2024 07:32:54 +0400
 
 node-mocha (10.2.0+ds1+~cs29.5.1-1) unstable; urgency=medium
 

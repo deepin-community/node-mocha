@@ -1,0 +1,7 @@
+@rollup/plugin-babel
+@rollup/plugin-commonjs
+@rollup/plugin-node-resolve
+date-format
+fs-extra
+rollup
+rollup-plugin-terser

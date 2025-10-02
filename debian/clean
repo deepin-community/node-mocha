@@ -2,6 +2,8 @@ mocha.1
 images/
 docs/_site/
 docs/example/chai.js
+flat/index.cjs
 log-symbols/index.cjs
 workerpool/dist/
-workerpool/src/generated/embeddedWorker.js
+workerpool/src/generated/
+workerpool/types/

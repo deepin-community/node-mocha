@@ -1,1 +1,1 @@
-mjs2cjs -a index.js
+mjs2cjs -o index.cjs index.js
