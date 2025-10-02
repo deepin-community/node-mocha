@@ -2,6 +2,7 @@
 0002-Use-full-path-in-examples.patch
 0003-Remove-useless-shebang.patch
 0004-Commonjs-for-log-symbols.patch
-0005-Fix-build-for-recent-node-del.patch
+0005-Commonjs-for-flat.patch
 0006-Update-to-flat-6.patch
 0007-workerpool-src-Do-not-embed-the-date.patch
+0008-update-rollup-config.patch

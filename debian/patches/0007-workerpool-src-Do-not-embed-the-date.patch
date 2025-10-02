@@ -1,18 +1,18 @@
 Description: workerpool/src/*.js: Do not embed the date.
 Author: Vagrant Cascadian <vagrant@reproducible-builds.org>
 Forwarded: not-needed
-Last-Update: 2023-05-01
+Last-Update: 2024-04-07
 
---- a/workerpool/gulpfile.js
-+++ b/workerpool/gulpfile.js
-@@ -16,7 +16,6 @@
-   var version = require('./package.json').version;  // module version
+--- a/workerpool/rollup.config.mjs
++++ b/workerpool/rollup.config.mjs
+@@ -11,7 +11,6 @@
+     const version = packages.version;  // module version
  
-   return String(fs.readFileSync('./src/header.js'))
--      .replace('@@date', today)
-       .replace('@@version', version);
+     return String(fse.readFileSync('./src/header.js'))
+-        .replace('@@date', today)
+         .replace('@@version', version);
  }
- 
+ fse.emptyDirSync("./dist/");
 --- a/workerpool/src/header.js
 +++ b/workerpool/src/header.js
 @@ -5,7 +5,6 @@

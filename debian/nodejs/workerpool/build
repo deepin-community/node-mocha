@@ -1,1 +1,3 @@
-NODE_ENV=production gulp
+mkdir -p src/generated
+NODE_ENV=production rollup -c rollup.config.mjs
+tsc -p .
